@@ -46,7 +46,7 @@ Developing a full-stack AI-integrated web app deployed on **Azure**.
 - Implementing enterprise authentication with **Entra ID** and a config-driven **multi-tenant architecture**
 - **Stack:** React · TypeScript · PostgreSQL · Azure
 
-#### [Ruta Magisterial](https://apptesting.jgminnovation.org/)
+#### [Ruta Docente](https://apptesting.jgminnovation.org/)
 *Adaptive exam prep for Peruvian teachers (MINEDU nombramiento and ascenso exams)*
 
 A teacher takes one short diagnostic, and every round of practice after that is built from what she got wrong.

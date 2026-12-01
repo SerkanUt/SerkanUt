@@ -2,21 +2,28 @@
  
 **Computer Science @ New Jersey Institute of Technology (NJIT)** · AI/ML · Software Engineering
  
-I build full-stack applications, backend systems, and AI-integrated software, and I do research applying deep learning and computer vision to real-world problems, especially in **medical imaging** and **robotics**.
+I build full-stack applications, backend systems, and AI-integrated software, and I do research applying deep learning and computer vision to real-world problems such as **medical imaging**.
  
 [![Portfolio](https://img.shields.io/badge/Portfolio-osutoglu.com-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://osutoglu.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Orhan%20Serkan%20Utoglu-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/orhan-serkan-utoglu/)
 [![Email](https://img.shields.io/badge/Email-utogluserkan%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:utogluserkan@gmail.com)
- 
+
+### 📢 Attention Employers!!
+
+Looking for an intern who loves building AI-powered software as much as debugging it? 👀
+I'm currently open to **internship and new-grad opportunities** for 2027.
+
+[![Resume](https://img.shields.io/badge/📄_View_My_Resume-2EA44F?style=for-the-badge)](YOUR-RESUME-LINK-HERE)
+
 ---
  
 ## ⚡ Quick Facts
- 
+  
 - 🚀 Building AI-integrated applications at **JGM Innovation**
 - 🔬 Researching **AI-driven X-ray image analysis** (NJIT × Rutgers × NY VA)
 - 🧪 Previously worked on ML research for **fluorescence quantum yield prediction**
 - 🤖 Member of **NJIT Robotics**, working on VEX robotics and technical infrastructure
-- 💬 Ask me about computer vision, PyTorch, FastAPI, or full-stack development
+- 🎬 Outside of code, I'm a film enthusiast who loves watching, analyzing, and making films
 ---
  
 ## 🔭 Currently Working On
@@ -29,24 +36,44 @@ Developing a deep learning pipeline for **fluoroscopy image analysis** and **pro
 - Detecting prosthetic skin markers with **Faster R-CNN**
 - Handling marker occlusions and tracking marker positions across image sequences
 - **Stack:** Python · PyTorch · Faster R-CNN · OpenCV
-### AI-Integrated Applications @ JGM Innovation
-*Software Engineering*
- 
-Building applications that integrate AI into real-world software products.
- 
-- Designing and developing AI-powered features end to end, from backend services to user-facing interfaces
-- Integrating machine learning and LLM capabilities into production applications
+
+### AI Web Designer Intern @ JGM Innovation
+*September 2026 – Present*
+
+Developing a full-stack AI-integrated web app deployed on **Azure**.
+
+- Integrating **Claude via Azure AI Foundry** with background-job processing
+- Implementing enterprise authentication with **Entra ID** and a config-driven **multi-tenant architecture**
+- **Stack:** React · TypeScript · PostgreSQL · Azure
+
+#### [Ruta Magisterial](https://apptesting.jgminnovation.org/)
+*Adaptive exam prep for Peruvian teachers (MINEDU nombramiento and ascenso exams)*
+
+A teacher takes one short diagnostic, and every round of practice after that is built from what she got wrong.
+
+- **Diagnostic and priority engine:** server-graded assessment with a deterministic ranking of what to study next
+- **AI-generated weekly study routes:** Azure OpenAI writes the plan, constrained to the exam taxonomy and recalculated as the teacher practices
+- **Practice sessions and AI tutor:** generated sessions with feedback on answers
+- **Question generator:** new exam-style items, kept only if three independent blind solves agree with the answer key
+- **Full-length practice exams** built from official past exam booklets
+- **Admin dashboard** with usage analytics and an audit trail
+
+**Stack:** TypeScript, React, Fastify, PostgreSQL, Azure OpenAI, Microsoft Entra External ID, Azure (Bicep), GitHub Actions CI/CD
 ---
  
 ## 💻 Featured Projects
  
 | Project | Description | Tech |
 |---|---|---|
-| 🎬 **ReelReaction** | AI-powered film testing platform that compares a scene's *intended* emotions with viewers' *actual* facial reactions. Uses facial expression recognition and **Dynamic Time Warping** to align responses while accounting for reaction delays. | React, FastAPI, Python, Py-Feat, SQLite |
-| 🏋️ **Optimal** | Full-stack coaching platform with workout assignments, nutrition tracking, authentication, and real-time chat. | React, Flask, PostgreSQL, Firebase, Azure |
-| 🇰🇷 **KoLearn** | Korean language-learning app with translation, daily Korean news, and AI-generated stories tailored to each user's learned vocabulary. | React Native (Expo), JavaScript, Node.js, Python, Gemini API |
-| 🧬 **Fluorescence Quantum Yield Prediction** | Multidisciplinary research comparing ML models that predict fluorescence quantum yields from molecular SMILES, exploring molecular representations and deep learning approaches. | PyTorch, MoLFormer, RDKit, Gradient Boosting |
- 
+| 🎬 [ReelReaction](https://github.com/SerkanUt/ReelReaction) | AI-powered film testing platform that compares a scene's *intended* emotions with viewers' *actual* facial reactions. Uses facial expression recognition and **Dynamic Time Warping** to align responses while accounting for reaction delays. | React, FastAPI, Python, Py-Feat, SQLite |
+| 🏋️ [Optimal](https://github.com/cs490-groupproj) | Full-stack coaching platform with workout assignments, nutrition tracking, authentication, and real-time chat. | React, Flask, PostgreSQL, Firebase, Azure |
+| 🇰🇷 [KoLearn](https://github.com/SerkanUt/KoLearn) | Korean language-learning app with translation, daily Korean news, and AI-generated stories tailored to each user's learned vocabulary. | React Native (Expo), JavaScript, Node.js, Python, Gemini API |
+| 🧬 [Fluorescence Quantum Yield Prediction](https://github.com/SerkanUt/FQY-Research) | Multidisciplinary research comparing ML models that predict fluorescence quantum yields from molecular SMILES, exploring molecular representations and deep learning approaches. | PyTorch, MoLFormer, RDKit, Gradient Boosting |
+| 🚗 [ModMyCar](https://github.com/jonastirona/cs388groupproject) | Mobile social platform for car enthusiasts with garage management, hierarchical mod tracking, and community sharing. Features authentication, friend systems, location-based discovery, real-time automotive news feeds, and multimedia posts with likes and comments. | Kotlin, Supabase, Android Studio |
+| 🎹 [Noteify](https://github.com/SerkanUt/Sheetly) | AI music transcription app that turns piano recordings (MP3) or MIDI files into readable sheet music. Chains a **Transkun** transcription model with a **MIDI-to-score transformer** and checks each result's tempo and rhythm, falling back to a different engine when the reading looks wrong. An interactive score player highlights each note as it plays, kept in sync with the original recording through **Dynamic Time Warping** (DTW) alignment. | React, FastAPI, Python, PyTorch, Celery, Redis, AWS S3, Verovio |
+| 🎨 [Declutter](https://github.com/SerkanUt/Declutter) | Daily art-journal PWA that gives artists four fresh prompt words a day (a color, a movie, an object and a place) drawn from popular Wikipedia article titles. Includes a journal for writing, photo and sketch attachments, a daily streak, and a calendar archive. Works offline and keeps all data on the device. | React, TypeScript, Vite, IndexedDB, PWA, Wikipedia API |
+| 🖐️ [Interactable Filter](https://github.com/SerkanUt/Interactable-Filter) | Real-time webcam filter you control with your hands. Pinch to grab and drag the four corners of a shape, and everything inside it gets a live effect (invert, thermal, edges, or the legendary**Sandevistan** from the fantastic anime Cyberpunk Edgerunners). Sandevistan is a motion-trail effect that stacks shaded silhouettes of you behind your live image while the room outside the shape freezes, and you switch it on and off with a **peace sign**. Hand tracking and person segmentation run in a background thread, and all drawing is done in **GPU shaders** to hold a steady 30 fps. | Python, MediaPipe, OpenCV, ModernGL (OpenGL/GLSL), GLFW, NumPy 
+
 ---
  
 ## 🛠️ Tech Stack

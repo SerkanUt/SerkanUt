@@ -13,10 +13,12 @@ I build full-stack applications, backend systems, and AI-integrated software, an
 Looking for an intern who loves building AI-powered software as much as debugging it? 👀
 I'm currently open to **internship and new-grad opportunities** for 2027.
 
-[![Resume](https://img.shields.io/badge/📄_View_My_Resume-2EA44F?style=for-the-badge)](YOUR-RESUME-LINK-HERE)
+[![Resume](https://img.shields.io/badge/📄_View_My_Resume-2EA44F?style=for-the-badge)](https://osutoglu.com/resume.pdf)
 
 ---
  
+<img src="https://raw.githubusercontent.com/AnderMendoza/AnderMendoza/main/assets/line-neon.gif" width="100%">
+
 ## ⚡ Quick Facts
   
 - 🚀 Building AI-integrated applications at **JGM Innovation**
@@ -26,6 +28,8 @@ I'm currently open to **internship and new-grad opportunities** for 2027.
 - 🎬 Outside of code, I'm a film enthusiast who loves watching, analyzing, and making films
 ---
  
+<img src="https://raw.githubusercontent.com/AnderMendoza/AnderMendoza/main/assets/line-neon.gif" width="100%">
+
 ## 🔭 Currently Working On
  
 ### AI-Driven X-Ray Image Analysis & Prediction
@@ -61,6 +65,8 @@ A teacher takes one short diagnostic, and every round of practice after that is 
 **Stack:** TypeScript, React, Fastify, PostgreSQL, Azure OpenAI, Microsoft Entra External ID, Azure (Bicep), GitHub Actions CI/CD
 ---
  
+<img src="https://raw.githubusercontent.com/AnderMendoza/AnderMendoza/main/assets/line-neon.gif" width="100%">
+
 ## 💻 Featured Projects
  
 | Project | Description | Tech |
@@ -76,6 +82,8 @@ A teacher takes one short diagnostic, and every round of practice after that is 
 
 ---
  
+<img src="https://raw.githubusercontent.com/AnderMendoza/AnderMendoza/main/assets/line-neon.gif" width="100%">
+
 ## 🛠️ Tech Stack
  
 **Languages**
@@ -121,6 +129,8 @@ A teacher takes one short diagnostic, and every round of practice after that is 
  
 ---
  
+<img src="https://raw.githubusercontent.com/AnderMendoza/AnderMendoza/main/assets/line-neon.gif" width="100%">
+
 ## 📫 Let's Connect
  
 I'm always open to research collaborations, internships, and interesting AI/software projects.
